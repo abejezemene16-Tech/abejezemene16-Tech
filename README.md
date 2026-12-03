@@ -84,9 +84,7 @@ I am a **Full-Stack Web Developer** and student at **Bahir Dar University, Ethio
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=abejezemene16-Tech&theme=github-compact&hide_border=true&area=true" alt="Abeje's Activity Graph" />
 </div>
 
-<div align="center">
-  <img src="https://streak-stats.demolab.com/?user=abejezemene16-Tech&theme=github-dark-blue&hide_border=true" alt="GitHub Streak" />
-</div>
+
 
 ---
 
