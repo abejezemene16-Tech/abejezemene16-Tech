@@ -74,9 +74,14 @@ I am a **Full-Stack Web Developer** and student at **Bahir Dar University, Ethio
 
 ### 📊 GitHub Analytics
 
+### 📊 GitHub Analytics
+
 <div align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=abejezemene16-Tech&show_icons=true&theme=github_dark&hide_border=true&include_all_commits=true" alt="Abeje's GitHub Stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=abejezemene16-Tech&layout=compact&theme=github_dark&hide_border=true" alt="Top Languages" />
+  <img src="https://streak-stats.demolab.com/?user=abejezemene16-Tech&theme=github-dark-blue&hide_border=true" alt="GitHub Streak" />
+</div>
+
+<div align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=abejezemene16-Tech&theme=github-compact&hide_border=true&area=true" alt="Abeje's Activity Graph" />
 </div>
 
 <div align="center">
